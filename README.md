@@ -1,5 +1,9 @@
 # BTC Ledger — Trade 3 Assets, Keep the Most BTC
 
+![make.fun](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4.svg)
+![rank](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/Jaeshawn666/btc-ledger-20261211/rank.svg)
+![reward](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/Jaeshawn666/btc-ledger-20261211/reward.svg)
+
 Entry for the make.fun bounty
 [u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
 ($50, 3 places, closes 2026-12-11 12:00 UTC / 20:00 CST).
